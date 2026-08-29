@@ -799,17 +799,6 @@ Special thanks to everyone who contributed to the development, testing, document
 **Tuba Jameel** — Frontend Developer & UI/UX Designer
 **Zubia Naeem** — QA & Testing / Documentation
 
----
-
-## 📫 Contact
-
-### Fatima Asif
-
-**GitHub:**
-https://github.com/fatimaasif1508-code
-
-**LinkedIn:**
-https://www.linkedin.com/in/fatima-asif-a28ab73ab/
 
 ---
 
